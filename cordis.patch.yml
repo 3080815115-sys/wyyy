@@ -1,0 +1,4 @@
+# Bundle patch for dsh-boot-intro (derived from dsh-boot-skin).
+- insert:
+    - id: boot-intro
+      name: 'dsh-boot-intro'

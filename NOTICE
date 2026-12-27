@@ -1,0 +1,14 @@
+dsh-boot-intro 0.1.0
+
+本插件基于第三方插件 @ultraslow/dsh-boot-skin 0.1.0 修改而来，不是从零编写的。
+原插件来源：https://github.com/Hankerlove/oh-my-dsh-plugin/tree/main/packages/dsh-boot-skin
+原插件许可证：MIT
+
+修改内容：
+- 包名、插件 id、HTTP 路由（/boot-intro）、数据目录（$DSH_HOME/boot-intro/）改为 dsh-boot-intro，
+  避免与原插件 @ultraslow/dsh-boot-skin 冲突。
+- 新增：首次加载时把包内自带的开机片 assets/dsh_boot_intro_7s.mp4 写入数据目录并设为开机动画。
+- 聊天壁纸默认关闭，且不附带任何壁纸文件。
+- client.js 中保留了原安装里已有的 phase2-navy 界面样式；该样式只在本插件自己的壁纸开启时生效。
+
+开机动画与聊天壁纸视频素材由本插件的制作者提供。
